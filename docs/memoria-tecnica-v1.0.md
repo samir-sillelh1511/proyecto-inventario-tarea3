@@ -1,1 +1,36 @@
-docs/memoria-tecnica-v1.0.md
+    -                -                          -                 -    # Memoria Técnica v1.0          -           -               -                           - 
+
+* **Proyecto:** Tarea 3
+* **Roles:** Infraestructura `[Nombre]`, Red y Seguridad `[Nombre]`, Servicios e Identidad `[Nombre]`
+
+## 1. Red y topología
+![Topología de red](nombre-de-tu-imagen.png)
+
+* **Red de acceso:** `192.168.1.0/24`
+* **Red interna aislada:** `10.10.10.0/24`
+* **Acceso remoto:** Tailscale con **VM1** haciendo de *subnet router*
+* **Nota:** Packet Tracer muestra el diseño lógico de red; el montaje real está en VirtualBox con las 3 VMs
+
+| Máquina | Rol | IPs | Puertos | Reglas principales |
+| :--- | :--- | :--- | :--- | :--- |
+| **VM1** | Infraestructura / Router / VPN | `192.168.1.201`, `10.10.10.1` + Tailscale | `22/tcp`, Tailscale | `ufw` activo; permite SSH autorizado y tráfico entre redes |
+| **VM2** | Web (Django / Nginx / Gunicorn) | `192.168.1.202`, `10.10.10.2` | `22/tcp`, `80/tcp` | Conecta a **VM3** por el puerto `5432` |
+| **VM3** | Base de datos (PostgreSQL 18) | `10.10.10.3` | `22/tcp`, `5432/tcp` | Solo acepta `5432` desde `10.10.10.2/32`; sin internet directo |
+
+## 2. Máquinas y servicios
+* **VM1:** `[Recursos]` — `[SO]` — Enrutamiento, `ufw` y Tailscale
+* **VM2:** `[Recursos]` — `[SO]` — Aplicación web Django + Nginx + Gunicorn
+* **VM3:** `[Recursos]` — `[SO]` — PostgreSQL 18 (`inventario_db`, usuario `vm3_user`)
+* **Otros servicios (DNS / DHCP / identidad):** `[Indicar qué habéis puesto o qué queda para el siguiente sprint]`
+
+## 3. Cómo se monta (sin contraseñas reales)
+> No pongas contraseñas ni claves reales aquí; usa `<TU_PASSWORD>` o `.env` local.
+
+1. Preparar red y `ufw` en **VM1** y comprobar Tailscale.
+2. Instalar PostgreSQL 18 en **VM3**, crear la base de datos y abrir `5432/tcp` solo a **VM2** (`10.10.10.2/32`).
+3. Desplegar la app en **VM2** conectada a `10.10.10.3:5432`.
+
+## 4. Pruebas y estado actual
+* **Hecho:** `[Ej. ping entre VMs, prueba de puerto 5432, repo creado]`
+* **Problemas resueltos:** `[Ej. dar internet temporal a VM3 para instalar paquetes]`
+* **Siguiente paso:** `[Ej. terminar VM2, subir evidencias y preparar los 5 minutos de defensa]`

@@ -18,10 +18,10 @@
 | **VM3** | Base de datos (PostgreSQL 18) | `10.10.10.3` | `22/tcp`, `5432/tcp` | Solo acepta `5432` desde `10.10.10.2/32`; sin internet directo |
 
 ## 2. Máquinas y servicios
-* **VM1:** `[Recursos]` — `[SO]` — Enrutamiento, `ufw` y Tailscale
-* **VM2:** `[Recursos]` — `[SO]` — Aplicación web Django + Nginx + Gunicorn
-* **VM3:** `[Recursos]` — `[SO]` — PostgreSQL 18 (`inventario_db`, usuario `vm3_user`)
-* **Otros servicios (DNS / DHCP / identidad):** `[todavia no insertadas en este version1.0]`
+* **VM1:** `[1 vCPU, 2 GB RAM, 15 GB disco]` — `[Ubuntu Server TLS]` — Enrutamiento, `ufw` y Tailscale
+* **VM2:** `[2 vCPU, 4 GB RAM, 20 GB disco]` — `[Ubuntu Server TLS]` — Aplicación web Django + Nginx + Gunicorn
+* **VM3:** `[2 vCPU, 4 GB RAM, 20 GB disco]` — `[Ubuntu Server TLS]` — PostgreSQL 18 (`inventario_db`, usuario `vm3_user`)
+* **Otros servicios (DNS / DHCP / identidad):** `[todavia no insertadas en este version 1.0]`
 
 ## 3. Cómo se monta (sin contraseñas reales)
 > No pongas contraseñas ni claves reales aquí; usa `<TU_PASSWORD>` o `.env` local.

@@ -1,7 +1,7 @@
     -                -                          -                 -    # Memoria Técnica v1.0          -           -               -                           - 
 
 * **Proyecto:** Tarea 3
-* **Roles:** Infraestructura `[Nombre]`, Red y Seguridad `[Nombre]`, Servicios e Identidad `[Nombre]`
+* **Roles:** Infraestructura `Angel Lopez`, Red y Seguridad `Samir illescas`, Servicios e Identidad `J.Antonio cali`
 
 ## 1. Red y topología
 ![Topología de red](nombre-de-tu-imagen.png)

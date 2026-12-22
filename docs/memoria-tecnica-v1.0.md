@@ -4,7 +4,7 @@
 * **Roles:** Infraestructura `Angel Lopez`, Red y Seguridad `Samir illescas`, Servicios e Identidad `J.Antonio cali`
 
 ## 1. Red y topología
-![Topología de red](nombre-de-tu-imagen.png)
+![Topología de red](packet.png)
 
 * **Red de acceso:** `192.168.1.0/24`
 * **Red interna aislada:** `10.10.10.0/24`

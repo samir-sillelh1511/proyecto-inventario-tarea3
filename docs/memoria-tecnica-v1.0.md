@@ -21,7 +21,7 @@
 * **VM1:** `[Recursos]` — `[SO]` — Enrutamiento, `ufw` y Tailscale
 * **VM2:** `[Recursos]` — `[SO]` — Aplicación web Django + Nginx + Gunicorn
 * **VM3:** `[Recursos]` — `[SO]` — PostgreSQL 18 (`inventario_db`, usuario `vm3_user`)
-* **Otros servicios (DNS / DHCP / identidad):** `[Indicar qué habéis puesto o qué queda para el siguiente sprint]`
+* **Otros servicios (DNS / DHCP / identidad):** `[todavia no insertadas en este version1.0]`
 
 ## 3. Cómo se monta (sin contraseñas reales)
 > No pongas contraseñas ni claves reales aquí; usa `<TU_PASSWORD>` o `.env` local.
@@ -31,6 +31,6 @@
 3. Desplegar la app en **VM2** conectada a `10.10.10.3:5432`.
 
 ## 4. Pruebas y estado actual
-* **Hecho:** `[Ej. ping entre VMs, prueba de puerto 5432, repo creado]`
-* **Problemas resueltos:** `[Ej. dar internet temporal a VM3 para instalar paquetes]`
-* **Siguiente paso:** `[Ej. terminar VM2, subir evidencias y preparar los 5 minutos de defensa]`
+* **Hecho:** `[Ejemplo: ping entre VMs, prueba de puerto 5432, repo creado]`
+* **Problemas resueltos:** `[Ejemplo: dar internet temporal a VM3 para instalar paquetes]`
+* **Siguiente paso:** `[Ejemplo: terminar VM2, subir evidencias y preparar los 5 minutos de defensa]`
